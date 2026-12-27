@@ -1,0 +1,7 @@
+/* Tailwind v4 بدون preflight، وبالبادئة tw: */
+@layer theme;
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" source(none);
+@source "../app";
+@source "../components";
+@import "./components/site.css";

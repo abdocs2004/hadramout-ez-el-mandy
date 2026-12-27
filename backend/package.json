@@ -1,0 +1,22 @@
+{
+  "name": "hadramout-backend",
+  "version": "1.0.0",
+  "description": "API: حضرموت عز المندي (Node.js + Express + MySQL)",
+  "main": "server/index.js",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "db:setup": "node scripts/setup-db.js",
+    "test": "node --no-warnings --test tests/unit.test.js tests/api.test.js",
+    "demo": "node --no-warnings scripts/demo.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5",
+    "nodemailer": "^6.9.16"
+  }
+}
